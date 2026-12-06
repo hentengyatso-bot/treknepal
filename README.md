@@ -15,19 +15,6 @@ This is a learning project, built to practise Django models, REST APIs, authenti
 - **Responsive design:** works on phones, tablets and desktops, with loading, empty and error states on every page
 - **Production-ready settings:** environment variables, PostgreSQL support, WhiteNoise for static files, Cloudinary for uploaded images, HTTPS security settings, API rate limiting
 
-## Screenshots
-
-| | |
-| --- | --- |
-| **Home**<br>![Home](screenshots/home.png) | **Treks, with a filter applied**<br>![Treks list](screenshots/treks-filtered.png) |
-| **Trek detail with reviews**<br>![Trek detail](screenshots/trek-detail.png) | **Blog**<br>![Blog](screenshots/blog.png) |
-| **Post detail with comments**<br>![Post detail](screenshots/post-detail.png) | **Login**<br>![Login](screenshots/login.png) |
-| **Django admin**<br>![Admin](screenshots/admin.png) | **Mobile view**<br>![Mobile](screenshots/mobile.png) |
-
-**REST API (browsable API at `/api/v1/treks/`)**
-
-![DRF browsable API](screenshots/api-treks.png)
-
 ## Tech stack
 
 - **Backend:** Python, Django 5, Django REST Framework, SimpleJWT, django-filter, django-cors-headers
