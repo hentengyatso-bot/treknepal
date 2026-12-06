@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}TrekNepal - Trek Nepal's Best Routes{% endblock %}
+
+{% block content %}
+<section class="hero text-center py-5">
+<div class="container py-5">
+    <h1 class="display-4">Trek Nepal</h1>
+    <p class="lead mb-4">Find your next adventure, read honest hiker reviews and travel stories from the Himalayas.</p>
+    <a href="/treks/" class="btn btn-warning btn-lg me-2">Browse treks</a>
+    <a href="/blog/" class="btn btn-outline-light btn-lg">Read the blog</a>
+</div>
+</section>
+<div class="container mt-5">
+<h2 class="mb-3">Top-rated treks</h2>
+<div class="row g-4" id="top-treks">
+    <div class="text-center py-4"><div class="spinner-border"></div></div>
+</div>
+
+<h2 class="mt-5 mb-3">Latest from the blog</h2>
+<div class="row g-4" id="latest-posts">
+    <div class="text-center py-4"><div class="spinner-border"></div></div>
+</div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+{% load static %}
+<script src="{% static 'js/home.js' %}"></script>
+{% endblock %}

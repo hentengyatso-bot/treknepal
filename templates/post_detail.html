@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Blog post - TrekNepal{% endblock %}
+
+{% block content %}
+<div class="container mt-4" id="app" data-slug="{{ slug }}" style="max-width: 820px;">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="/blog/">Blog</a></li>
+      <li class="breadcrumb-item active">Post</li>
+    </ol>
+  </nav>
+
+  <div id="post-box">
+    <div class="text-center py-5"><div class="spinner-border"></div></div>
+  </div>
+
+  <div id="comments-section" class="d-none">
+    <hr class="my-5">
+    <h2 class="mb-3">Comments</h2>
+    <div id="comment-form-box" class="mb-4"></div>
+    <div id="comment-list"></div>
+    <button id="more-comments" class="btn btn-outline-secondary d-none mt-2">Load more comments</button>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'js/post_detail.js' %}"></script>
+{% endblock %}

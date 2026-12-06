@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Trek details - TrekNepal{% endblock %}
+
+{% block content %}
+<div class="container mt-4" id="app" data-slug="{{ slug }}">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="/treks/">Treks</a></li>
+      <li class="breadcrumb-item active">Details</li>
+    </ol>
+  </nav>
+
+  <div id="trek-info">
+    <div class="text-center py-5"><div class="spinner-border"></div></div>
+  </div>
+
+  <hr class="my-5">
+  <h2 class="mb-3">Reviews</h2>
+  <div id="review-form-box" class="mb-4"></div>
+  <div id="review-list"></div>
+  <button id="more-reviews" class="btn btn-outline-secondary d-none mt-2">Load more reviews</button>
+
+  <div id="related" class="d-none mt-5">
+    <h2 class="mb-3">Related posts</h2>
+    <div class="row g-4" id="related-posts"></div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'js/trek_detail.js' %}"></script>
+{% endblock %}
